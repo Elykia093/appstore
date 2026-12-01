@@ -1,6 +1,6 @@
 services:
   anheyu:
-    image: anheyu/pro:1.9.5@sha256:c48b7fff475bc0d21d042e1444526e4701951c21b8d3784450e38656e71b4366
+    image: anheyu/pro:1.9.6@sha256:5b0fb1215fb1bafc1a9118245c0f5924922104cfc4aab0c88aa0afeaaf3eca18
     container_name: ${CONTAINER_NAME}
     restart: always
     labels:
