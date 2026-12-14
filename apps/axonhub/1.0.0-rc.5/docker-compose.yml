@@ -1,6 +1,6 @@
 services:
   axonhub:
-    image: looplj/axonhub:v1.0.0-rc.5@sha256:23cd34938fdcbc7f2ffbb9372d774aad381959431861c09ff647dfeb731f5c3f
+    image: looplj/axonhub:v1.0.0-rc.6@sha256:07820cfb3e1dcdc48d4018d18049c64a50985d9d10548cfd3a735e27f13ed996
     container_name: ${CONTAINER_NAME}
     restart: always
     environment:
