@@ -58,7 +58,7 @@
 | Anheyu | `1.9.6` | `anheyu/pro:1.9.6` | `8091:8091` | `./data`、`./themes`、`./static`、`./backup` |
 | CLIProxyAPI | `8.1.29` | `eceasy/cli-proxy-api:v8.1.29` | `8317:8317` | `./config.yaml`、`./auths`、`./logs` |
 | Lsky Pro | `2.1` | `ghcr.io/walrus8364/lsky-pro:latest` | `8000:80` | `./data:/var/www/html`，PostgreSQL/Redis/Admin/License 由环境变量注入 |
-| New API | `1.0.0-rc.52` | `calciumion/new-api:v1.0.0-rc.52` | `3000:3000` | `./data`、`./logs`，PostgreSQL DSN 由环境变量注入 |
+| New API | `1.0.0-rc.53` | `calciumion/new-api:v1.0.0-rc.53` | `3000:3000` | `./data`、`./logs`，PostgreSQL DSN 由环境变量注入 |
 | AxonHub | `1.0.0-rc.6` | `looplj/axonhub:v1.0.0-rc.6` | `18090:8090` | `./config.yml`、`./data`，内置 `/health` 健康检查 |
 
 说明：
